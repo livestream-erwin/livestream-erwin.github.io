@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Stream | Nama Kamu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎬 Live Stream – Nama Kamu</h1>
+    <p>Welcome to my YouTube Live</p>
+  </header>
+
+  <section class="live">
+    <h2>🔴 Currently Live</h2>
+    <!-- Ganti ID channel YouTube kamu di bawah -->
+    <div class="video-container">
+      <iframe
+        src="https://www.youtube.com/embed/live_stream?channel=UC0r7zxDwdAIrqjPfUCYTfkQ"
+        frameborder="0"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nama Kamu | <a href="https://youtube.com/@channelkamu" target="_blank">My YouTube</a></p>
+  </footer>
+</body>
+</html>
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdfaf6;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #c48f65;
+  color: white;
+  padding: 40px 20px;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  max-width: 80%;
+  margin: 20px auto;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  background: #222;
+  color: #eee;
+  padding: 20px;
+}
